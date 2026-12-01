@@ -1,5 +1,12 @@
 # Path redirects for when this project is later served on spartasite.com.
 # /styles.css and /contact.js are omitted on purpose: this site uses those paths.
+
+# Short URLs for the Catholic funeral Mass Q&A (were soft-200 homepage).
+/catholic-funeral-mass-program-order              https://spartasite.com/rememberedwell/questions/catholic-funeral-mass-program-order/  301
+/catholic-funeral-mass-program-order/             https://spartasite.com/rememberedwell/questions/catholic-funeral-mass-program-order/  301
+/rememberedwell/catholic-funeral-mass-program-order   https://spartasite.com/rememberedwell/questions/catholic-funeral-mass-program-order/  301
+/rememberedwell/catholic-funeral-mass-program-order/  https://spartasite.com/rememberedwell/questions/catholic-funeral-mass-program-order/  301
+
 /products/*           https://templates.spartasite.com/products/:splat  301
 /questions/*          https://templates.spartasite.com/questions/:splat 301
 /feedback             https://templates.spartasite.com/feedback         301
