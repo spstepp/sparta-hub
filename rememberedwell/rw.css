@@ -31,18 +31,15 @@ footer a {
   }
 }
 
-/* List links (questions lists, Etsy lists, cards): block-level 44px row
-   so wrapped text stays under the same hit box and list bullets stay
-   on the first line. */
-ul a:not(.cta),
-ol a:not(.cta) {
-  display: block;
-  box-sizing: border-box;
-  min-height: 44px;
+/* Comfortable spacing between list items (including stacked link lists). */
+ul li,
+ol li {
+  margin: 10px 0;
 }
 
-/* Other inline links (for example, a lone sentence link): 44px hit area
-   via a centered pseudo-element, so line height stays the same. */
+/* Inline links (including mid-sentence links inside <li>): stay inline so
+   sentences never break, and expand the hit area to 44px via a centered
+   pseudo-element. */
 a:not(.cta) {
   position: relative;
 }
@@ -57,10 +54,8 @@ a:not(.cta)::before {
   transform: translate(-50%, -50%);
 }
 
-/* Nav, footer, and list links already meet 44px; don't stack a second hit box. */
+/* Nav and footer links already meet 44px; don't stack a second hit box. */
 nav a::before,
-footer a::before,
-ul a::before,
-ol a::before {
+footer a::before {
   content: none;
 }
